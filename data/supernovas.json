@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Crab Nebula",
+    "image": "images/crab-nebula.jpg",
+    "description": "Remnant of SN 1054",
+    "funfact": "Contains a pulsar spinning 30 times per second",
+    "wiki": "https://en.wikipedia.org/wiki/Crab_Nebula"
+  },
+  {
+    "name": "SN 1987A",
+    "image": "images/sn1987a.webp",
+    "description": "Bright supernova in the Large Magellanic Cloud",
+    "funfact": "First naked-eye supernova since 1604",
+    "wiki": "https://en.wikipedia.org/wiki/SN_1987A"
+  },
+  {
+    "name": "Cassiopeia A",
+    "image": "images/cassiopeiaa.jpg",
+    "description": "Youngest known supernova remnant in the Milky Way",
+    "funfact": "Exploded around 1680 but not observed at the time",
+    "wiki": "https://en.wikipedia.org/wiki/Cassiopeia_A"
+  },
+  {
+    "name": "Eagle Nebula",
+    "image": "images/eagle-nebula.webp",
+    "description": "Nebula: Famous for the 'Pillars of Creation'.",
+    "funfact": "Pillars are about 5 light-years tall.",
+    "wiki": "https://en.wikipedia.org/wiki/Eagle_Nebula"
+  }
+]

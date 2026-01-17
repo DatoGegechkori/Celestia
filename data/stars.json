@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Sirius",
+    "image": "images/Sirius.jpg",
+    "description": "Brightest star in night sky, 8.6 light-years away.",
+    "wiki": "https://en.wikipedia.org/wiki/Sirius"
+  },
+  {
+    "name": "Proxima Centauri",
+    "image": "images/Proxima.jpg",
+    "description": "Closest star to the Sun, 4.24 light-years away.",
+    "wiki": "https://en.wikipedia.org/wiki/Proxima_Centauri"
+  },
+  {
+    "name": "VY Canis Majoris",
+    "image": "images/VY.jpg",
+    "description": "One of the largest known stars, Red Hypergiant.",
+    "wiki": "https://en.wikipedia.org/wiki/VY_Canis_Majoris"
+  },
+  {
+    "name": "Polaris",
+    "image": "images/Polaris.jpg",
+    "description": "North Star, Cepheid variable, 433 light-years away.",
+    "wiki": "https://en.wikipedia.org/wiki/Polaris"
+  },
+  {
+    "name": "Magnetar",
+    "image": "images/Magnetar.jpg",
+    "description": "Ultra-dense neutron star with the strongest magnetic fields known.",
+    "wiki": "https://en.wikipedia.org/wiki/Magnetar"
+  },
+  {
+    "name": "Castor",
+    "image": "images/Binary.jpg",
+    "description": "A famous binary star system in the Gemini constellation with six stars orbiting each other in pairs.",
+    "wiki": "https://en.wikipedia.org/wiki/Castor_(star)"
+  }
+]

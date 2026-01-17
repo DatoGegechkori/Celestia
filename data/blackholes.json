@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Sagittarius A*",
+    "image": "images/sgr-a-2022.jpg",
+    "description": "The supermassive black hole at the center of our Milky Way galaxy.",
+    "details": "4 million times the mass of the Sun, imaged by EHT in 2022.",
+    "wiki": "https://en.wikipedia.org/wiki/Sagittarius_A*",
+    "funfact": "It's relatively quiet — but occasionally snacks on gas clouds!"
+  },
+  {
+    "name": "M87*",
+    "image": "images/m87-eht-2019.jpg",
+    "description": "The first black hole ever photographed, in galaxy M87.",
+    "details": "6.5 billion solar masses, with a bright accretion disk.",
+    "wiki": "https://en.wikipedia.org/wiki/Messier_87#Supermassive_black_hole",
+    "funfact": "Its shadow is larger than our entire solar system."
+  },
+  {
+    "name": "Cygnus X-1",
+    "image": "images/cygnus-x1.png",
+    "description": "One of the strongest black hole candidates and the first discovered.",
+    "details": "Stellar-mass black hole pulling material from a companion star.",
+    "wiki": "https://en.wikipedia.org/wiki/Cygnus_X-1",
+    "funfact": "It helped convince scientists black holes really exist."
+  }
+]

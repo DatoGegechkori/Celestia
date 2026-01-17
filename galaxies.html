@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celestia — Galaxies</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+
+  <header class="nav">
+    <h1 class="logo">Celestia</h1>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="stars.html">Stars</a></li>
+      <li><a href="galaxies.html" class="active">Galaxies</a></li>
+      <li><a href="blackholes.html">Black Holes</a></li>
+    </ul>
+    <div class="burger">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <section class="galaxy-carousel-section">
+    <div id="galaxyCarousel" class="carousel">
+      <div class="slides"></div>
+    </div>
+    <p class="carousel-description"></p>
+  </section>
+
+  <section class="milky-way">
+    <img src="images/Milky-way.png" alt="Milky Way" class="milky-img">
+    <div class="milky-content">
+      <p class="milky-small">The Milky Way</p>
+      <p class="milky-para">Our home galaxy — a spiral of stars, dust, and mystery. A tiny island in a sea of galaxies.</p>
+    </div>
+  </section>
+
+  <section class="galaxy-filter">
+    <h2 class="section-title">Types of Galaxies</h2>
+    <div class="filters"></div>
+    <div id="galaxyGrid" class="galaxy-grid"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <h3 class="footer-logo">Celestia</h3>
+      <ul class="footer-links">
+        <li><a href="stars.html">Stars</a></li>
+        <li><a href="galaxies.html">Galaxies</a></li>
+        <li><a href="blackholes.html">Black Holes</a></li>
+      </ul>
+      <p>© 2026 Celestia — Explore the cosmos</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/galaxies.js"></script>
+</body>
+</html>

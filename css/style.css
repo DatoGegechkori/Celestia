@@ -1,0 +1,891 @@
+:root {
+  --bg-main: #070B14;
+  --bg-section: #0C1222;
+  --card-bg: #141b2e;
+  --text-main: #E6E8F0;
+  --text-muted: #9AA3C7;
+  --accent-star: #F5C77A;
+  --accent-blue: #364677;
+  --accent-red: #E06B6B;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* ==================== NAVIGATION ==================== */
+.nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 80px;
+  background: var(--bg-section);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: var(--accent-star);
+}
+
+.menu {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.menu a {
+  color: var(--text-main);
+  transition: 0.3s;
+}
+
+.menu a.active,
+.menu a:hover {
+  color: var(--accent-star);
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 25px;
+  height: 3px;
+  background: var(--text-main);
+  border-radius: 2px;
+}
+
+.nav.scrolled {
+  padding: 10px 80px;
+  background: rgba(12, 18, 34, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+
+/* ==================== FOOTER ==================== */
+.footer {
+  background: #050814;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: var(--accent-star);
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  color: var(--text-main);
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--accent-blue);
+}
+
+.footer p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* ==================== STARFIELD ==================== */
+#starfield {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: var(--bg-main);
+}
+
+/* ==================== HOME PAGE ==================== */
+.hero {
+  background: url('../images/Space.jpg') center/cover no-repeat;
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 11, 20, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: var(--text-muted);
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 80px;
+  background: var(--bg-section);
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.feature-card {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px var(--accent-star);
+}
+
+.feature-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  color: var(--accent-star);
+  margin-bottom: 10px;
+}
+
+.facts {
+  display: flex;
+  justify-content: space-around;
+  padding: 80px;
+  background: var(--bg-main);
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.fact {
+  max-width: 300px;
+  text-align: center;
+}
+
+.fact h4 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: var(--accent-star);
+}
+
+/* ==================== STARS PAGE ==================== */
+.hero-stars {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.hero-stars .sun {
+  width: 60vh;
+  max-width: 90%;
+  margin-bottom: 20px;
+  animation: sun-zoom 7s ease-in-out infinite alternate;
+}
+
+@keyframes sun-zoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.1); }
+}
+
+.hero-text h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  color: var(--text-muted);
+}
+
+section h2 {
+  text-align: center;
+  color: var(--accent-star);
+  margin: 80px 0 40px;
+  font-size: clamp(24px, 3vw, 36px);
+}
+
+.grid-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 80px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.star-card, .const-card, .super-card {
+  background: var(--card-bg);
+  width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.star-card:hover, .const-card:hover, .super-card:hover {
+  box-shadow: 0 0 20px var(--accent-star);
+}
+
+.star-card img, .const-card img, .super-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.star-card h3, .const-card h3, .super-card h3 {
+  color: var(--accent-star);
+  margin-bottom: 10px;
+}
+
+.star-card p, .super-card p {
+  color: var(--text-muted);
+}
+
+.supernova-hero {
+  min-height: 100vh;
+  background: url("../images/Supernova.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+.supernova-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 11, 20, 0.45);
+}
+
+.supernova-overlay {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  text-align: center;
+}
+
+.supernova-hero h2 {
+  color: var(--accent-star);
+  margin-bottom: 20px;
+}
+
+.supernova-hero p {
+  color: var(--text-muted);
+  font-size: clamp(16px, 2vw, 20px);
+}
+
+/* ==================== GALAXIES PAGE ==================== */
+.galaxy-carousel-section {
+  padding: 160px 20px 40px;
+  text-align: center;
+}
+
+#galaxyCarousel {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#galaxyCarousel .slides {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+#galaxyCarousel .slide {
+  min-width: 100%;
+  position: relative;
+}
+
+#galaxyCarousel .slide img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+#galaxyCarousel .galaxy-name {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: rgba(0,0,0,0.5);
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: var(--accent-star);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: var(--accent-star);
+  border: none;
+  font-size: 28px;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.3s;
+  z-index: 10;
+}
+
+.carousel-btn:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+.carousel-btn.prev { left: 20px; }
+.carousel-btn.next { right: 20px; }
+
+.carousel-dots {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.carousel-dots span {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 6px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.carousel-dots span.active {
+  background: var(--accent-star);
+}
+
+.carousel-description {
+  margin-top: 20px;
+  color: var(--text-muted);
+  font-size: clamp(16px, 2vw, 20px);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.milky-way {
+  position: relative;
+  margin: 60px 20px;
+}
+
+.milky-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  min-height: 300px;
+  object-fit: cover;
+}
+
+.milky-content {
+  position: absolute;
+  left: 6%;
+  bottom: 8%;
+  max-width: 420px;
+  padding: 16px;
+  background: rgba(7,11,20,0.6);
+  border-radius: 10px;
+  backdrop-filter: blur(4px);
+}
+
+.milky-small {
+  color: var(--accent-star);
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.milky-para {
+  color: var(--text-main);
+  font-size: 16px;
+}
+
+.galaxy-filter {
+  padding: 60px 20px 100px;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--accent-star);
+  margin-bottom: 40px;
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  background: transparent;
+  color: var(--text-main);
+  border: 1px solid var(--accent-star);
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.filters button:hover, .filters button.active {
+  background: var(--accent-star);
+  color: var(--bg-main);
+}
+
+.galaxy-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.galaxy-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.galaxy-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(245, 199, 122, 0.2);
+}
+
+.galaxy-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.galaxy-card .card-body {
+  padding: 20px;
+}
+
+.galaxy-card h3 {
+  color: var(--accent-star);
+  margin-bottom: 10px;
+}
+
+.galaxy-card p {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* Galaxy Modal */
+.galaxy-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.galaxy-modal.active {
+  display: flex;
+}
+
+.galaxy-modal .modal-content {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 640px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(245, 199, 122, 0.15);
+}
+
+.galaxy-modal img {
+  width: 100%;
+  max-height: 45vh;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.galaxy-modal h2 {
+  color: var(--accent-star);
+  margin: 20px 0 12px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.galaxy-modal .modal-description {
+  color: var(--text-main);
+  font-size: 17px;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.galaxy-modal .modal-details {
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  font-style: italic;
+}
+
+.galaxy-modal .wiki-link {
+  display: block;
+  text-align: center;
+  background: var(--accent-star);
+  color: var(--bg-main);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+
+.galaxy-modal .wiki-link:hover {
+  opacity: 0.9;
+}
+
+.close-modal {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  font-size: 36px;
+  color: var(--text-muted);
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  transition: background 0.3s;
+}
+
+.close-modal:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ==================== BLACK HOLES PAGE ==================== */
+.bh-hero {
+  min-height: 100vh;
+  background: url('../images/bh-hero.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 120px 80px 80px;
+  position: relative;
+}
+
+.bh-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 11, 20, 0.65);
+  z-index: 0;
+}
+
+.bh-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  text-align: left;
+}
+
+.bh-hero h2 {
+  font-size: clamp(48px, 8vw, 80px);
+  color: var(--accent-star);
+  margin-bottom: 20px;
+}
+
+.bh-hero p {
+  font-size: clamp(24px, 4vw, 36px);
+  color: var(--text-main);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.scroll-hint {
+  font-size: 20px;
+  color: var(--text-muted);
+  margin-top: 60px;
+}
+
+.timeline-section {
+  padding: 100px 20px;
+  background: transparent;
+}
+
+.timeline-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.timeline-content h2 {
+  font-size: clamp(36px, 6vw, 56px);
+  color: var(--accent-star);
+  margin-bottom: 20px;
+
+}
+
+.timeline-content p {
+  font-size: 22px;
+  color: var(--text-muted);
+  max-width: 800px;
+  margin: 0 auto 100px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: linear-gradient(to bottom, var(--accent-blue), var(--accent-star));
+  border-radius: 3px;
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+.timeline-stage {
+  display: flex;
+  align-items: center;
+  margin-bottom: 120px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.timeline-stage.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.timeline-stage.left {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.timeline-stage.right {
+  flex-direction: row;
+  text-align: left;
+}
+
+.timeline-stage img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 0 50px rgba(245, 199, 122, 0.4);
+  margin: 0 80px;
+  border: 4px solid var(--accent-star);
+  flex-shrink: 0;
+}
+
+.stage-text {
+  flex: 1;
+  padding: 0 40px;
+}
+
+.stage-text h3 {
+  font-size: 32px;
+  color: var(--accent-star);
+  margin-bottom: 16px;
+}
+
+.stage-text p {
+  font-size: 19px;
+  color: var(--text-main);
+  line-height: 1.7;
+}
+
+/* Rotating Black Hole Animation. Credit: https://github.com/saivittalb/black-hole-animation */
+.bh-final-animation {
+  width: 320px;
+  height: 320px;
+  position: relative;
+  display: grid;
+  place-content: center;
+  background: transparent;
+  margin-right: 160px;
+}
+
+.bh-final-animation b,
+.bh-final-animation b:before,
+.bh-final-animation b:after {
+  display: block;
+  border-radius: 50%;
+}
+
+.bh-final-animation b {
+  width: 50vmin;
+  height: 51vmin;
+  max-width: 320px;
+  max-height: 320px;
+  box-shadow: 
+    1vmin 0 3vmin 2vmin #f50,
+    inset -1vmin 0 3vmin 4vmin #f80,
+    -4vmin 0 35vmin 0 #f60;
+  animation: bh 5s linear infinite;
+}
+
+@keyframes bh {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(-360deg); }
+}
+
+.bh-final-animation b:before,
+.bh-final-animation b:after {
+  content: "";
+  background: white;
+  position: relative;
+  top: 6vmin;
+}
+
+.bh-final-animation b:before {
+  width: 3vmin;
+  height: 3vmin;
+  left: 40vmin;
+  box-shadow: 
+    yellow 0 0 2vmin 2vmin,
+    yellow 2vmin 4vmin 2vmin 0.5vmin;
+}
+
+.bh-final-animation b:after {
+  width: 38vmin;
+  height: 38vmin;
+  opacity: 0.03;
+  left: -14vmin;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 420px) {
+  .nav { padding: 20px 30px; }
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+    background: var(--bg-section);
+    position: absolute;
+    top: 80px;
+    right: 30px;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  .menu.active { display: flex; }
+  .burger { display: flex; }
+
+  .features, .facts, .grid-container { flex-direction: column; align-items: center; }
+  .feature-card, .star-card, .const-card, .super-card { width: 90%; }
+  .hero h2 { font-size: 32px; }
+  .hero p { font-size: 16px; }
+  .footer-links { flex-direction: column; gap: 15px; }
+
+  .timeline::before { left: 20px; }
+  .timeline-stage {
+    flex-direction: column !important;
+    text-align: center !important;
+    margin-bottom: 80px;
+  }
+  .timeline-stage img {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 30px;
+  }
+  .stage-text { padding: 0 20px; }
+  .stage-text h3, .stage-text p {width: 280px;}
+
+  .nav.scrolled {
+    padding: 10px 30px;
+  }
+
+  .bh-final-animation{
+    margin-left: 170px;
+  }
+
+  .bh-hero-content {
+    text-align: center;
+  }
+}

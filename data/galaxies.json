@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Sombrero Galaxy",
+    "type": "Spiral",
+    "image": "images/sombrero.jpg",
+    "description": "Famous for its bright nucleus and prominent dust lane.",
+    "wiki": "https://en.wikipedia.org/wiki/Sombrero_Galaxy",
+    "details": "The Sombrero Galaxy (M104) is a spiral galaxy located 31 million light-years away. It is famous for its bright central bulge, prominent dust lane, and extensive halo of stars. M104 is one of the most studied galaxies due to its unique structure."
+  },
+  {
+    "name": "Andromeda",
+    "type": "Spiral",
+    "image": "images/andromeda.jpg",
+    "description": "The closest spiral galaxy to the Milky Way, on a collision course with it.",
+    "wiki": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+    "details": "Andromeda (M31) is a spiral galaxy located about 2.5 million light-years from the Milky Way. It contains roughly one trillion stars and is the largest galaxy in the Local Group. Andromeda and the Milky Way are predicted to collide in about 4.5 billion years, forming a new elliptical galaxy."
+  },
+  {
+    "name": "Messier 87",
+    "type": "Elliptical",
+    "image": "images/m87.jpg",
+    "description": "A giant elliptical galaxy in the Virgo cluster, home to a supermassive black hole.",
+    "wiki": "https://en.wikipedia.org/wiki/Messier_87",
+    "details": "Messier 87 is a massive elliptical galaxy about 53 million light-years away in the Virgo Cluster. It hosts a supermassive black hole, whose event horizon was imaged by the Event Horizon Telescope in 2019. M87 has a large population of globular clusters and a prominent jet of energetic plasma."
+  },
+  {
+    "name": "Triangulum Galaxy",
+    "type": "Spiral",
+    "image": "images/triangulum.jpg",
+    "description": "A smaller spiral galaxy near Andromeda, also known as M33.",
+    "wiki": "https://en.wikipedia.org/wiki/Triangulum_Galaxy",
+    "details": "The Triangulum Galaxy (M33) is a spiral galaxy approximately 3 million light-years from Earth. It is the third-largest member of the Local Group and has an active star-forming disk. M33 is rich in HII regions and contains hundreds of thousands of stars."
+  },
+  {
+    "name": "Whirlpool Galaxy",
+    "type": "Spiral",
+    "image": "images/whirlpool.jpg",
+    "description": "Also known as M51, a classic grand-design spiral interacting with a companion galaxy.",
+    "wiki": "https://en.wikipedia.org/wiki/Whirlpool_Galaxy",
+    "details": "The Whirlpool Galaxy is a grand-design spiral galaxy approximately 23 million light-years away. It is interacting with a smaller companion galaxy, NGC 5195. Its prominent spiral arms and star-forming regions make it a key object for studying spiral structure."
+  },
+  {
+    "name": "Milky Way",
+    "type": "Spiral",
+    "image": "images/milkyway.jpg",
+    "description": "Our home galaxy, containing over 100 billion stars.",
+    "wiki": "https://en.wikipedia.org/wiki/Milky_Way",
+    "details": "The Milky Way is a barred spiral galaxy comprising over 100 billion stars, including our Sun. It has several spiral arms, a central bulge, and a supermassive black hole at the center. The galaxy is approximately 100,000 light-years in diameter and is part of the Local Group of galaxies."
+  },
+  {
+    "name": "Large Magellanic Cloud",
+    "type": "Irregular",
+    "image": "images/lmc.webp",
+    "description": "A nearby irregular galaxy, satellite of the Milky Way.",
+    "wiki": "https://en.wikipedia.org/wiki/Large_Magellanic_Cloud",
+    "details": "The Large Magellanic Cloud is an irregular galaxy about 163,000 light-years away. It is a satellite of the Milky Way and contains several notable star-forming regions, including the Tarantula Nebula. The LMC plays an important role in studies of stellar evolution and cosmology."
+  },
+  {
+    "name": "Small Magellanic Cloud",
+    "type": "Irregular",
+    "image": "images/smc.jpg",
+    "description": "Another nearby irregular galaxy, visible from the southern hemisphere.",
+    "wiki": "https://en.wikipedia.org/wiki/Small_Magellanic_Cloud",
+    "details": "The Small Magellanic Cloud is a dwarf irregular galaxy roughly 200,000 light-years away. It is a companion to the Large Magellanic Cloud and the Milky Way. The SMC contains numerous star clusters, nebulae, and is actively forming new stars."
+  },
+  {
+    "name": "NGC 1300",
+    "type": "Spiral",
+    "image": "images/ngc1300.jpg",
+    "description": "A classic barred spiral galaxy in the Eridanus constellation.",
+    "wiki": "https://en.wikipedia.org/wiki/NGC_1300",
+    "details": "NGC 1300 is a barred spiral galaxy about 61 million light-years away. It is known for its prominent central bar and well-defined spiral arms. NGC 1300 is often studied to understand the dynamics of barred galaxies and star formation within spiral arms."
+  },
+  {
+    "name": "Centaurus A",
+    "type": "Elliptical",
+    "image": "images/centaurusa.jpg",
+    "description": "A peculiar elliptical galaxy with a supermassive black hole emitting jets.",
+    "wiki": "https://en.wikipedia.org/wiki/Centaurus_A",
+    "details": "Centaurus A is an elliptical galaxy about 13 million light-years away. It is notable for its active galactic nucleus, producing jets of high-energy particles. The galaxy has a complex structure with a dust lane and is a major subject in studies of galaxy evolution and supermassive black holes."
+  },
+  {
+    "name": "NGC irregular",
+    "type": "Irregular",
+    "image": "images/ngcirregular.jpg",
+    "description": "An irregular galaxy with a distorted shape caused by gravitational interactions.",
+    "wiki": "https://en.wikipedia.org/wiki/NGC_irregular",
+    "details": "This irregular galaxy has a distorted shape due to gravitational interactions with neighboring galaxies. It provides insights into galaxy collisions, tidal forces, and irregular star formation patterns."
+  },
+  {
+    "name": "Black Eye Galaxy",
+    "type": "Spiral",
+    "image": "images/blackeye.webp",
+    "description": "Also called M64, notable for its dark band of absorbing dust in front of the bright nucleus.",
+    "wiki": "https://en.wikipedia.org/wiki/Black_Eye_Galaxy",
+    "details": "M64, the Black Eye Galaxy, is a spiral galaxy about 17 million light-years away. Its dark dust lane gives it the 'black eye' appearance. M64 is studied for its unusual counter-rotating gas disk and star formation."
+  },
+  {
+    "name": "NGC 4993",
+    "type": "Elliptical",
+    "image": "images/ngc4993.jpg",
+    "description": "Host of a famous neutron star merger detected in 2017.",
+    "wiki": "https://en.wikipedia.org/wiki/NGC_4993",
+    "details": "NGC 4993 is an elliptical galaxy approximately 130 million light-years away. It gained fame as the host galaxy of GW170817, the first observed neutron star merger producing gravitational waves and electromagnetic radiation."
+  },
+  {
+    "name": "Maffei 1",
+    "type": "Elliptical",
+    "image": "images/maffei1.jpg",
+    "description": "A nearby large elliptical galaxy in the constellation Cassiopeia.",
+    "wiki": "https://en.wikipedia.org/wiki/Maffei_1",
+    "details": "Maffei 1 is a giant elliptical galaxy about 10 million light-years away. It is heavily obscured by the Milky Way’s dust, making it challenging to observe. It is one of the largest nearby galaxies in the IC catalog."
+  },
+  {
+    "name": "IC 1101",
+    "type": "Elliptical",
+    "image": "images/ic1101.webp",
+    "description": "One of the largest known galaxies, located in the Abell 2029 cluster.",
+    "wiki": "https://en.wikipedia.org/wiki/IC_1101",
+    "details": "IC 1101 is a supergiant elliptical galaxy roughly 1.07 billion light-years away. It is one of the largest known galaxies, spanning more than 6 million light-years in diameter. IC 1101 dominates the Abell 2029 galaxy cluster."
+  },
+  {
+    "name": "Messier 32",
+    "type": "Elliptical",
+    "image": "images/m32.jpg",
+    "description": "A compact elliptical galaxy, satellite of Andromeda.",
+    "wiki": "https://en.wikipedia.org/wiki/Messier_32",
+    "details": "Messier 32 is a compact elliptical galaxy orbiting Andromeda. It contains a dense population of stars and shows signs of tidal interaction with its parent galaxy, providing insight into satellite galaxy dynamics."
+  },
+  {
+    "name": "NGC 6822",
+    "type": "Irregular",
+    "image": "images/ngc6822.jpg",
+    "description": "Also called Barnard’s Galaxy, a Local Group dwarf irregular galaxy.",
+    "wiki": "https://en.wikipedia.org/wiki/NGC_6822",
+    "details": "NGC 6822 is a dwarf irregular galaxy in the Local Group, about 1.6 million light-years away. It has active star-forming regions and is studied as a prototype for irregular dwarf galaxies."
+  },
+  {
+    "name": "IC 1613",
+    "type": "Irregular",
+    "image": "images/ic1613.jpg",
+    "description": "A Local Group dwarf irregular galaxy with low metallicity.",
+    "wiki": "https://en.wikipedia.org/wiki/IC_1613",
+    "details": "IC 1613 is a dwarf irregular galaxy in the Local Group, located 2.3 million light-years away. It has low metallicity and numerous Cepheid variable stars, making it important for distance measurements."
+  },
+  {
+    "name": "NGC 4449",
+    "type": "Irregular",
+    "image": "images/ngc4449.jpg",
+    "description": "A starburst irregular galaxy in the constellation Canes Venatici.",
+    "wiki": "https://en.wikipedia.org/wiki/NGC_4449",
+    "details": "NGC 4449 is a dwarf irregular galaxy with intense star formation, located 12 million light-years away. It is rich in gas and young star clusters, making it a laboratory for studying starburst activity."
+  },
+  {
+    "name": "WLM",
+    "type": "Irregular",
+    "image": "images/wlm.jpg",
+    "description": "Wolf–Lundmark–Melotte galaxy, a Local Group dwarf irregular.",
+    "wiki": "https://en.wikipedia.org/wiki/Wolf%E2%80%93Lundmark%E2%80%93Melotte_galaxy",
+    "details": "WLM is a dwarf irregular galaxy in the Local Group, roughly 3 million light-years away. It contains young stars and HII regions and is used to study chemical evolution in low-mass galaxies."
+  }
+]

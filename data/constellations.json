@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Orion",
+    "image": "images/Orion.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Orion_(constellation)"
+  },
+  {
+    "name": "Ursa Major",
+    "image": "images/Ursamajor.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Ursa_Major"
+  },
+  {
+    "name": "Scorpius",
+    "image": "images/Scorpius.jpg",
+    "wiki": "https://en.wikipedia.org/wiki/Scorpius_(constellation)"
+  }
+]
