@@ -3,16 +3,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const burger = document.querySelector('.burger');
   const menu = document.querySelector('.menu');
 
-  const nav = document.querySelector('.nav');
-
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-      nav.classList.add('scrolled');
-    } else {
-      nav.classList.remove('scrolled');
-    }
-  });
-
   if (burger && menu) {
     burger.addEventListener('click', () => {
       menu.classList.toggle('active');

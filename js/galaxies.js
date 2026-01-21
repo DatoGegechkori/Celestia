@@ -118,7 +118,7 @@ document.addEventListener('DOMContentLoaded', () => {
             modalImg.alt = g.name;
             modalTitle.textContent = g.name;
             modalDesc.textContent = g.description;
-            modalDetails.textContent = g.details || '';
+            modalDetails.textContent = g.details;
             wikiLink.href = g.wiki;
             modal.classList.add('active');
           });

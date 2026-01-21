@@ -73,13 +73,6 @@ body {
   border-radius: 2px;
 }
 
-.nav.scrolled {
-  padding: 10px 80px;
-  background: rgba(12, 18, 34, 0.95);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
-}
-
 
 /* ==================== FOOTER ==================== */
 .footer {
@@ -135,7 +128,7 @@ body {
 
 /* ==================== HOME PAGE ==================== */
 .hero {
-  background: url('../images/Space.jpg') center/cover no-repeat;
+  background: url('../images/Space.jpg') center/cover;
   position: relative;
   height: 100vh;
   display: flex;
@@ -304,7 +297,7 @@ section h2 {
 
 .supernova-hero {
   min-height: 100vh;
-  background: url("../images/Supernova.jpg") center/cover no-repeat;
+  background: url("../images/Supernova.jpg") center/cover;
   position: relative;
   display: flex;
   align-items: center;
@@ -316,7 +309,7 @@ section h2 {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(7, 11, 20, 0.45);
+  background: rgba(7, 11, 20, 0.6);
 }
 
 .supernova-overlay {
@@ -641,7 +634,7 @@ section h2 {
 /* ==================== BLACK HOLES PAGE ==================== */
 .bh-hero {
   min-height: 100vh;
-  background: url('../images/bh-hero.jpg') center/cover no-repeat;
+  background: url('../images/bh-hero.jpg') center/cover;
   display: flex;
   align-items: center;
   padding: 120px 80px 80px;
