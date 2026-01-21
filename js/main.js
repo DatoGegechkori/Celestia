@@ -1,5 +1,5 @@
-// Burger menu toggle
 document.addEventListener('DOMContentLoaded', () => {
+  // Burger menu toggle
   const burger = document.querySelector('.burger');
   const menu = document.querySelector('.menu');
 
@@ -8,6 +8,24 @@ document.addEventListener('DOMContentLoaded', () => {
       menu.classList.toggle('active');
       burger.classList.toggle('open');
     });
+  }
+
+  // Fixed nav
+  const nav = document.querySelector('.nav');
+  if (nav) {
+    const scrollThreshold = 100;
+
+    const updateNavPosition = () => {
+      if (window.scrollY > scrollThreshold) {
+        nav.style.position = 'fixed';
+        nav.style.top = '0';
+        nav.style.width = '100%';
+        nav.style.zIndex = '100';
+      }
+    };
+
+    window.addEventListener('scroll', updateNavPosition, { passive: true });
+    updateNavPosition();
   }
 
   // Starfield background
